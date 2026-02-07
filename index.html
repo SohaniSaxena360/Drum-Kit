@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Drum Kit</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
+</head>
+
+<body>
+  <h1 id="title">Drum 🥁 Kit</h1>
+  <div class="set">
+    <button class="w drum">w</button>
+    <button class="a drum">a</button>
+    <button class="s drum">s</button>
+    <button class="d drum">d</button>
+    <button class="j drum">j</button>
+    <button class="k drum">k</button>
+    <button class="l drum">l</button>
+  </div>
+  <label for="volume">Volume:</label>
+  <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+  <button id="record">Record</button>
+  <button id="stop" disabled>Stop</button>
+  <button id="play" disabled>Play</button>
+  
+  <button id="metronome">Metronome</button>
+  <input type="number" id="bpm" value="120" min="40" max="240"> BPM    
+
+<script src="index.js" charset="utf-8"></script>
+
+<footer>
+  Made with ❤️ in India .
+</footer>
+</body>
+</html>
